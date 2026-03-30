@@ -1,0 +1,39 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Water Quality Monitor</h1>
+    
+    <div class="cards">
+      <div class="card" id="phCard">pH: <span id="phValue">--</span></div>
+      <div class="card" id="tdsCard">TDS: <span id="tdsValue">--</span> ppm</div>
+      <div class="card" id="turbidityCard">Turbidity: <span id="turbidityValue">--</span> NTU</div>
+    </div>
+
+    <canvas id="lineChart" height="100"></canvas>
+
+    <h2>📋 Recent Readings</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>pH</th>
+          <th>TDS (ppm)</th>
+          <th>Turbidity (NTU)</th>
+        </tr>
+      </thead>
+      <tbody id="dataTable"></tbody>
+    </table>
+  </div>
+
+  <script src="/static/chart.js"></script>
+</body>
+</html>
